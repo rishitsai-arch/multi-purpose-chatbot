@@ -1,0 +1,23 @@
+streamlit
+python-dotenv
+
+# LLM
+langchain
+langchain-core
+langchain-groq
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+
+# PDF processing
+langchain-community
+langchain-text-splitters
+pypdf
+faiss-cpu
+
+# YouTube
+youtube-transcript-api
+
+# Web search
+duckduckgo-search
