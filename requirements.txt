@@ -20,4 +20,4 @@ faiss-cpu
 youtube-transcript-api
 
 # Web search
-duckduckgo-search
+ddgs
